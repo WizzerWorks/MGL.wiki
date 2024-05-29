@@ -28,6 +28,17 @@ cd external
 ./install_external.sh
 `````
 
+> [!NOTE]
+> If you see the following message while running build_external.sh
+>
+> -- Google Mock was not found - tests based on that will not build
+> CMake Error at CMakeLists.txt:300 (message):
+>   ENABLE_OPT set but SPIR-V tools not found.  Please run
+>   update_glslang_sources.py, set the ALLOW_EXTERNAL_SPIRV_TOOLS option to use
+>   a local install of SPIRV-Tools, or set ENABLE_OPT=0.
+>
+> Then run update_glslang_sources.py, and rebuild.
+
 ## Build MGL
 
 An Xcode project,**MGL.xcodeproj**, is provided to build the MGL components.
