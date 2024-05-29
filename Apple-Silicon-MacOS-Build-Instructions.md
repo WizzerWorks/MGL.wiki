@@ -37,7 +37,7 @@ cd external
 >   update_glslang_sources.py, set the ALLOW_EXTERNAL_SPIRV_TOOLS option to use
 >   a local install of SPIRV-Tools, or set ENABLE_OPT=0.
 >
-> Then run update_glslang_sources.py, and rebuild.
+> Then run './external/glslang/update_glslang_sources.py' and rebuild.
 
 ## Build MGL
 
