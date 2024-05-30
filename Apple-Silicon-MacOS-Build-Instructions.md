@@ -50,7 +50,7 @@ Open the xcodeproj and build any of:
 * **test_mgl_glfw**: runs the tests
 
 > [!NOTE]
-> Use the Xcode "Product->Scheme" menu to select one of the above three targets, activating it as the current build.
+> Use the Xcode "**Product->Scheme**" menu to select one of the above three targets, activating it as the current build.
 
 > [!NOTE]
 > The build artifacts will be placed in the _$HOME/Library/Developer/Xcode/DerivedData_ directory. For example, the libMGL.dylib
