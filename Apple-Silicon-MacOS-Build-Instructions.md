@@ -53,4 +53,4 @@ Open the xcodeproj and build any of:
 > The build artifacts will be placed in the $HOME/Library/Developer/Xcode/DerivedData directory. For example, the libMGL.dylib
 > dynamic library might be found in $HOME/Library/Developer/Xcode/DerivedData/MGL-dyyyehfhaopfgwexwfammefnalop/Build/Products/Debug/
 >
-> Use the menu "Product->Show Build Folder in Finder" to open this directory to locate the libMGL.dylib library.
+> Use the Xcode menu "**Product->Show Build Folder in Finder**" to open this directory to locate the libMGL.dylib library.
