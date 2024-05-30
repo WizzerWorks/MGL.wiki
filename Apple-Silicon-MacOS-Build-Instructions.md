@@ -46,8 +46,11 @@ An Xcode project,**MGL.xcodeproj**, is provided to build the MGL components.
 Open the xcodeproj and build any of:
 
 * **MGL**: produces libMGL.dylib
-* **GLFW**: produces libMGL.dylib and a patched GLFW that uses MGL.
+* **GLFW**: produces libMGL.dylib and a patched GLFW that uses MGL, libGLFW.dylib
 * **test_mgl_glfw**: runs the tests
+
+> [!NOTE}
+> Use the Xcode "Product->Scheme" menu to select one of the above three targets, activating it as the current build.
 
 > [!NOTE]
 > The build artifacts will be placed in the _$HOME/Library/Developer/Xcode/DerivedData_ directory. For example, the libMGL.dylib
