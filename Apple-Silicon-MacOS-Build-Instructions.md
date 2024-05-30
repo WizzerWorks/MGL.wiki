@@ -48,3 +48,7 @@ Open the xcodeproj and build any of:
 * **MGL**: produces libMGL.dylib
 * **GLFW**: produces libMGL.dylib and a patched GLFW that uses MGL.
 * **test_mgl_glfw**: runs the tests
+
+> [!NOTE]
+> The build artifacts will be placed in the $HOME/Library/Developer/Xcode/DerivedData directory. For example, the libMGL.dylib
+> dynamic library might be found in $HOME/Library/Developer/Xcode/DerivedData/MGL-dyyyehfhaopfgwexwfammefnalop/Build/Products/Debug/
