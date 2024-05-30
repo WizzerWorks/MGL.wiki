@@ -49,7 +49,7 @@ Open the xcodeproj and build any of:
 * **GLFW**: produces libMGL.dylib and a patched GLFW that uses MGL, libGLFW.dylib
 * **test_mgl_glfw**: runs the tests
 
-> [!NOTE}
+> [!NOTE]
 > Use the Xcode "Product->Scheme" menu to select one of the above three targets, activating it as the current build.
 
 > [!NOTE]
