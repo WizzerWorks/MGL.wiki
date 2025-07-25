@@ -41,7 +41,7 @@ cd external
 
 ## Build MGL
 
-An Xcode project,**MGL.xcodeproj**, is provided to build the MGL components.
+An Xcode project, **MGL.xcodeproj**, is provided to build the MGL components.
 
 Open the xcodeproj and build any of:
 
